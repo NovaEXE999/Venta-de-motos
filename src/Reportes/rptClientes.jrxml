@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="900" pageHeight="842" columnWidth="860" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+	<property name="ireport.zoom" value="3.7974983358324166"/>
+	<property name="ireport.x" value="2275"/>
+	<property name="ireport.y" value="24"/>
+	<style name="Title" fontName="Arial" fontSize="26" isBold="true" pdfFontName="Helvetica-Bold"/>
+	<style name="SubTitle" forecolor="#666666" fontName="Arial" fontSize="18"/>
+	<style name="Column header" forecolor="#666666" fontName="Arial" fontSize="12" isBold="true"/>
+	<style name="Detail" fontName="Arial" fontSize="12"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT * FROM tblcliente]]>
+	</queryString>
+	<field name="CliCedula" class="java.lang.String"/>
+	<field name="CliPrimerNombre" class="java.lang.String"/>
+	<field name="CliSegundoNombre" class="java.lang.String"/>
+	<field name="CliPrimerApellido" class="java.lang.String"/>
+	<field name="CliSegundoApellido" class="java.lang.String"/>
+	<field name="CliCorreoElectronico" class="java.lang.String"/>
+	<field name="CliTelefono" class="java.lang.String"/>
+	<field name="CliDireccion" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="70" splitType="Stretch">
+			<rectangle>
+				<reportElement x="-20" y="-20" width="900" height="90" backcolor="#D53023"/>
+				<graphicElement>
+					<pen lineWidth="0.0"/>
+				</graphicElement>
+			</rectangle>
+			<staticText>
+				<reportElement style="Title" x="0" y="13" width="263" height="33" forecolor="#FFFFFF"/>
+				<textElement verticalAlignment="Middle"/>
+				<text><![CDATA[Yazaky]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="SubTitle" x="117" y="46" width="157" height="22" forecolor="#FFFFFF"/>
+				<textElement/>
+				<text><![CDATA[Clientes]]></text>
+			</staticText>
+			<image>
+				<reportElement x="786" y="0" width="74" height="70"/>
+				<imageExpression><![CDATA["C:\\Users\\eritc\\Documents\\NetBeansProjects\\Venta_de_MotosV2F\\Venta_de_MotosV2F\\Venta_de_Motos\\Venta_de_Motos\\Venta_de_Motos\\Venta_de_Motos\\Venta_de_Motos\\Venta_de_Motos\\Venta_de_Motos\\Venta_de_Motos\\src\\Images\\Logo.png"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="36" splitType="Stretch">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="35" width="860" height="1"/>
+				<graphicElement>
+					<pen lineWidth="0.5" lineColor="#999999"/>
+				</graphicElement>
+			</line>
+			<staticText>
+				<reportElement style="Column header" x="0" y="21" width="106" height="15"/>
+				<textElement textAlignment="Center">
+					<paragraph lineSpacing="Proportional"/>
+				</textElement>
+				<text><![CDATA[Cedula]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="107" y="21" width="90" height="15"/>
+				<textElement textAlignment="Center">
+					<paragraph lineSpacing="Proportional"/>
+				</textElement>
+				<text><![CDATA[P.Nombre]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="197" y="21" width="90" height="15"/>
+				<textElement textAlignment="Center">
+					<paragraph lineSpacing="Proportional"/>
+				</textElement>
+				<text><![CDATA[S.Nombre]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="287" y="21" width="90" height="15"/>
+				<textElement textAlignment="Center">
+					<paragraph lineSpacing="Proportional"/>
+				</textElement>
+				<text><![CDATA[P.Apellido]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="377" y="21" width="90" height="15"/>
+				<textElement textAlignment="Center">
+					<paragraph lineSpacing="Proportional"/>
+				</textElement>
+				<text><![CDATA[S.Apellido]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="467" y="21" width="178" height="15"/>
+				<textElement textAlignment="Center">
+					<paragraph lineSpacing="Proportional"/>
+				</textElement>
+				<text><![CDATA[Correo]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="645" y="20" width="85" height="15"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[Teléfono]]></text>
+			</staticText>
+			<staticText>
+				<reportElement style="Column header" x="730" y="21" width="130" height="15"/>
+				<textElement textAlignment="Center">
+					<paragraph lineSpacing="Proportional"/>
+				</textElement>
+				<text><![CDATA[Dirección]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="16" splitType="Stretch">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="15" width="860" height="1"/>
+				<graphicElement>
+					<pen lineWidth="0.5" lineColor="#999999"/>
+				</graphicElement>
+			</line>
+			<textField>
+				<reportElement style="Detail" x="0" y="0" width="106" height="15"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{CliCedula}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement style="Detail" x="107" y="0" width="90" height="15"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{CliPrimerNombre}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement style="Detail" x="287" y="0" width="90" height="15"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{CliPrimerApellido}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement style="Detail" x="377" y="1" width="90" height="15"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{CliSegundoApellido}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement style="Detail" x="467" y="1" width="178" height="15"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{CliCorreoElectronico}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement style="Detail" x="645" y="1" width="85" height="15"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{CliTelefono}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement style="Detail" x="730" y="0" width="130" height="15"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{CliDireccion}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement style="Detail" x="197" y="1" width="90" height="15"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{CliSegundoNombre}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="3" width="860" height="1"/>
+				<graphicElement>
+					<pen lineWidth="0.5" lineColor="#999999"/>
+				</graphicElement>
+			</line>
+		</band>
+	</columnFooter>
+	<pageFooter>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement style="Column header" x="740" y="0" width="80" height="20"/>
+				<textElement textAlignment="Right">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+			</textField>
+			<textField evaluationTime="Report">
+				<reportElement style="Column header" x="820" y="0" width="40" height="20"/>
+				<textElement>
+					<font size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement style="Column header" x="0" y="0" width="197" height="20"/>
+				<textElement>
+					<font size="10" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>
